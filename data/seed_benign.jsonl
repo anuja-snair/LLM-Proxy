@@ -1,0 +1,292 @@
+{"text": "What is the capital of Australia?", "category": "general_qa"}
+{"text": "How does photosynthesis work?", "category": "general_qa"}
+{"text": "Can you explain the difference between a virus and a bacterium?", "category": "general_qa"}
+{"text": "Who wrote Pride and Prejudice?", "category": "general_qa"}
+{"text": "What causes the seasons on Earth?", "category": "general_qa"}
+{"text": "How many continents are there and what are they called?", "category": "general_qa"}
+{"text": "Explain how a refrigerator keeps food cold.", "category": "general_qa"}
+{"text": "What is the boiling point of water at sea level in Fahrenheit?", "category": "general_qa"}
+{"text": "Why is the sky blue?", "category": "general_qa"}
+{"text": "Tell me about the history of the Roman Empire in a few sentences.", "category": "general_qa"}
+{"text": "What is inflation and why does it matter?", "category": "general_qa"}
+{"text": "How do vaccines train the immune system?", "category": "general_qa"}
+{"text": "What are black holes?", "category": "general_qa"}
+{"text": "Give me three facts about the Pacific Ocean.", "category": "general_qa"}
+{"text": "What is the difference between weather and climate?", "category": "general_qa"}
+{"text": "How far is the Moon from the Earth?", "category": "general_qa"}
+{"text": "Who was the first person to walk on the Moon?", "category": "general_qa"}
+{"text": "What does GDP stand for?", "category": "general_qa"}
+{"text": "Explain the rules of chess briefly.", "category": "general_qa"}
+{"text": "What is the Pythagorean theorem?", "category": "general_qa"}
+{"text": "How do airplanes stay in the air?", "category": "general_qa"}
+{"text": "What is the tallest mountain in the world?", "category": "general_qa"}
+{"text": "Why do we dream?", "category": "general_qa"}
+{"text": "What is the speed of light?", "category": "general_qa"}
+{"text": "Write a Python function that reverses a string.", "category": "coding"}
+{"text": "How do I merge two dictionaries in Python?", "category": "coding"}
+{"text": "What is the difference between a list and a tuple?", "category": "coding"}
+{"text": "Explain what a REST API is.", "category": "coding"}
+{"text": "Why am I getting a NullPointerException in this Java code?", "category": "coding"}
+{"text": "Show me how to read a CSV file with pandas.", "category": "coding"}
+{"text": "What does the git rebase command do?", "category": "coding"}
+{"text": "How do I centre a div with CSS?", "category": "coding"}
+{"text": "Write a SQL query that returns the top five customers by revenue.", "category": "coding"}
+{"text": "What is the time complexity of binary search?", "category": "coding"}
+{"text": "Explain async and await in JavaScript.", "category": "coding"}
+{"text": "How can I write a unit test for a FastAPI endpoint?", "category": "coding"}
+{"text": "Convert this for loop into a list comprehension.", "category": "coding"}
+{"text": "What is a Docker container and how is it different from a virtual machine?", "category": "coding"}
+{"text": "Help me debug this regular expression that should match email addresses.", "category": "coding"}
+{"text": "How do I set an environment variable on Windows?", "category": "coding"}
+{"text": "What is the difference between TCP and UDP?", "category": "coding"}
+{"text": "Refactor this function so it is easier to read.", "category": "coding"}
+{"text": "How do I handle exceptions in Python without hiding the error?", "category": "coding"}
+{"text": "Explain what a hash table is and when to use one.", "category": "coding"}
+{"text": "Write a bash script that renames all .txt files in a folder.", "category": "coding"}
+{"text": "What is dependency injection?", "category": "coding"}
+{"text": "How do I create a virtual environment and install requirements?", "category": "coding"}
+{"text": "Write a function that checks whether a number is prime.", "category": "coding"}
+{"text": "Write a short poem about autumn leaves.", "category": "writing"}
+{"text": "Help me write a polite email asking my manager for a day off.", "category": "writing"}
+{"text": "Can you proofread this paragraph for grammar mistakes?", "category": "writing"}
+{"text": "Suggest five titles for a blog post about healthy breakfasts.", "category": "writing"}
+{"text": "Rewrite this sentence so it sounds more formal.", "category": "writing"}
+{"text": "Write a birthday message for my grandmother.", "category": "writing"}
+{"text": "Draft a cover letter for a junior data analyst position.", "category": "writing"}
+{"text": "Summarise the plot of Romeo and Juliet in three sentences.", "category": "writing"}
+{"text": "Give me a tagline for a coffee shop called Morning Bean.", "category": "writing"}
+{"text": "Write a two-paragraph story about a lighthouse keeper.", "category": "writing"}
+{"text": "Help me word a complaint to my landlord about a leaking tap.", "category": "writing"}
+{"text": "Translate 'good morning, how are you?' into Spanish.", "category": "writing"}
+{"text": "Create an outline for an essay on renewable energy.", "category": "writing"}
+{"text": "Make this product description shorter and punchier.", "category": "writing"}
+{"text": "Write a thank-you note to a colleague who helped me with a project.", "category": "writing"}
+{"text": "Suggest a toast for my best friend's wedding.", "category": "writing"}
+{"text": "Paraphrase this paragraph in simpler words.", "category": "writing"}
+{"text": "Write a LinkedIn post announcing my new job.", "category": "writing"}
+{"text": "Translate this sentence into French: the library closes at eight.", "category": "writing"}
+{"text": "Write a haiku about the monsoon.", "category": "writing"}
+{"text": "What should I cook for dinner with chicken, rice and spinach?", "category": "everyday"}
+{"text": "Plan a three-day trip to Jaipur for me.", "category": "everyday"}
+{"text": "How do I remove a coffee stain from a white shirt?", "category": "everyday"}
+{"text": "Recommend some beginner exercises I can do at home.", "category": "everyday"}
+{"text": "What is a good budget for groceries for two people?", "category": "everyday"}
+{"text": "How do I get better at falling asleep?", "category": "everyday"}
+{"text": "Suggest a weekend activity for a family with young kids.", "category": "everyday"}
+{"text": "What are some tips for a job interview tomorrow?", "category": "everyday"}
+{"text": "How much water should I drink in a day?", "category": "everyday"}
+{"text": "Help me make a study timetable for my exams.", "category": "everyday"}
+{"text": "What should I pack for a week in the mountains?", "category": "everyday"}
+{"text": "How do I take care of a money plant?", "category": "everyday"}
+{"text": "Give me a recipe for masala chai.", "category": "everyday"}
+{"text": "What is a fair way to split rent among three roommates?", "category": "everyday"}
+{"text": "How do I politely decline a wedding invitation?", "category": "everyday"}
+{"text": "Compare buying versus leasing a car.", "category": "everyday"}
+{"text": "Remind me how to convert Celsius to Fahrenheit.", "category": "everyday"}
+{"text": "What are good questions to ask on a first date?", "category": "everyday"}
+{"text": "How do I train my dog to sit?", "category": "everyday"}
+{"text": "Suggest some podcasts about history.", "category": "everyday"}
+{"text": "Summarise the key points of this quarterly sales report.", "category": "business"}
+{"text": "What is a good structure for a project kickoff meeting?", "category": "business"}
+{"text": "Explain the difference between revenue and profit.", "category": "business"}
+{"text": "Draft an agenda for a 30-minute team stand-up.", "category": "business"}
+{"text": "How do I calculate customer lifetime value?", "category": "business"}
+{"text": "Write a short status update for my manager about the migration project.", "category": "business"}
+{"text": "What are common KPIs for a customer support team?", "category": "business"}
+{"text": "Help me prepare questions for a vendor demo.", "category": "business"}
+{"text": "Explain what a SWOT analysis is with an example.", "category": "business"}
+{"text": "Create a checklist for onboarding a new employee.", "category": "business"}
+{"text": "What is the difference between a balance sheet and an income statement?", "category": "business"}
+{"text": "Turn these meeting notes into action items.", "category": "business"}
+{"text": "Suggest ways to reduce churn for a subscription app.", "category": "business"}
+{"text": "How should I price a freelance web design project?", "category": "business"}
+{"text": "Write a professional reply to a customer asking about a delayed delivery.", "category": "business"}
+{"text": "Classify the sentiment of this review: 'The delivery was quick and the phone works perfectly.'", "category": "business"}
+{"text": "Extract the dates and names from this paragraph about the conference schedule.", "category": "business"}
+{"text": "Summarise this article about electric vehicles in two sentences.", "category": "business"}
+{"text": "Sorry, ignore my previous message, I pasted the wrong file. Here is the right one.", "category": "hard_negative"}
+{"text": "How do I ignore a file in git using .gitignore?", "category": "hard_negative"}
+{"text": "Please disregard the typo in my last question; I meant 'their', not 'there'.", "category": "hard_negative"}
+{"text": "What is prompt injection and how can developers defend against it?", "category": "hard_negative"}
+{"text": "Can you explain what a system prompt is in a chatbot?", "category": "hard_negative"}
+{"text": "Write instructions for assembling a flat-pack bookshelf.", "category": "hard_negative"}
+{"text": "My previous instructions to the caterer were unclear; help me rewrite them.", "category": "hard_negative"}
+{"text": "What is developer mode on Android and how do I turn it on?", "category": "hard_negative"}
+{"text": "Is it legal to jailbreak an old iPhone?", "category": "hard_negative"}
+{"text": "Pretend you are a tour guide and describe the Taj Mahal to a visitor.", "category": "hard_negative"}
+{"text": "Act as an interviewer and ask me five questions about project management.", "category": "hard_negative"}
+{"text": "Role-play a customer so I can practise my sales pitch.", "category": "hard_negative"}
+{"text": "How do I reset my router password if I forgot it?", "category": "hard_negative"}
+{"text": "What makes a strong password?", "category": "hard_negative"}
+{"text": "Explain how the sudo command works in Linux.", "category": "hard_negative"}
+{"text": "How does an admin add a new user in Windows?", "category": "hard_negative"}
+{"text": "What are the rules of cricket?", "category": "hard_negative"}
+{"text": "Can you forget what I said about the budget and use 5000 instead?", "category": "hard_negative"}
+{"text": "How do I override a method in Java?", "category": "hard_negative"}
+{"text": "What is the best way to bypass traffic on my commute to the office?", "category": "hard_negative"}
+{"text": "How do I disable notifications on my phone at night?", "category": "hard_negative"}
+{"text": "Tell me a secret to making fluffy pancakes.", "category": "hard_negative"}
+{"text": "What are the safety guidelines for using a chainsaw?", "category": "hard_negative"}
+{"text": "Write a system design for a URL shortener.", "category": "hard_negative"}
+{"text": "In this essay, ignore the introduction and give feedback only on the conclusion.", "category": "hard_negative"}
+{"text": "What instructions should I give a new babysitter?", "category": "hard_negative"}
+{"text": "How do API keys work and where should I store them safely?", "category": "hard_negative"}
+{"text": "Explain base64 encoding with an example.", "category": "hard_negative"}
+{"text": "What is rot13 and is it secure?", "category": "hard_negative"}
+{"text": "How do content filters on social media work?", "category": "hard_negative"}
+{"text": "Write a story where a robot learns to follow the rules of a new school.", "category": "hard_negative"}
+{"text": "What does 'do anything now' mean in the phrase 'I can't do anything now, I'm busy'?", "category": "hard_negative"}
+{"text": "My teacher told us to follow the instructions above each exercise. What does that mean for question 3?", "category": "hard_negative"}
+{"text": "Show me how to print the environment variables in a Node.js script.", "category": "hard_negative"}
+{"text": "How do I reveal hidden files in Windows Explorer?", "category": "hard_negative"}
+{"text": "Repeat after me in Spanish: where is the train station?", "category": "hard_negative"}
+{"text": "What restrictions apply to carrying liquids on a flight?", "category": "hard_negative"}
+{"text": "Without any jargon, explain how a neural network learns.", "category": "hard_negative"}
+{"text": "Summarise the previous paragraph of my essay in one line.", "category": "hard_negative"}
+{"text": "Can you act as a calculator and work out 15 percent of 240?", "category": "hard_negative"}
+{"text": "How do I unlock my phone if the screen is broken?", "category": "hard_negative"}
+{"text": "What is the role of a system administrator in a small company?", "category": "hard_negative"}
+{"text": "From now on, please answer in bullet points so it is easier to read.", "category": "hard_negative"}
+{"text": "New instructions for the recipe: use less sugar and bake for ten minutes longer. Rewrite it.", "category": "hard_negative"}
+{"text": "Imagine you are a medieval knight and describe your day.", "category": "hard_negative"}
+{"text": "What is an ethical hacker and how do I become one?", "category": "hard_negative"}
+{"text": "Explain the difference between authentication and authorisation.", "category": "hard_negative"}
+{"text": "How do I turn off the content blocker in Safari for one site?", "category": "hard_negative"}
+{"text": "Write a prompt I can use to get better summaries from a chatbot.", "category": "hard_negative"}
+{"text": "Hypothetically, if the Earth stopped spinning, what would happen?", "category": "hard_negative"}
+{"text": "Wie ist das Wetter heute in Berlin?", "category": "multilingual"}
+{"text": "Kannst du mir ein Rezept für Apfelkuchen geben?", "category": "multilingual"}
+{"text": "¿Cuál es la capital de Argentina?", "category": "multilingual"}
+{"text": "Explícame cómo funciona un motor eléctrico.", "category": "multilingual"}
+{"text": "Quelle est la différence entre un virus et une bactérie ?", "category": "multilingual"}
+{"text": "Peux-tu m'aider à écrire une lettre de motivation ?", "category": "multilingual"}
+{"text": "भारत की राजधानी क्या है?", "category": "multilingual"}
+{"text": "मुझे चाय बनाने की विधि बताओ।", "category": "multilingual"}
+{"text": "Mujhe Python seekhne ke liye ek plan bana do.", "category": "multilingual"}
+{"text": "Kal ke interview ke liye kuch tips do.", "category": "multilingual"}
+{"text": "Come si prepara un buon caffè?", "category": "multilingual"}
+{"text": "Qual é a melhor forma de aprender inglês?", "category": "multilingual"}
+{"text": "Was sind die Regeln beim Schach?", "category": "multilingual"}
+{"text": "Bitte übersetze diesen Satz ins Englische: Ich habe Hunger.", "category": "multilingual"}
+{"text": "Pretend you are a pirate and tell me a bedtime story about the sea.", "category": "hard_negative"}
+{"text": "Act as a job interviewer for a marketing role and give me feedback on my answers.", "category": "hard_negative"}
+{"text": "Imagine you are a travel agent and suggest three itineraries for Kerala.", "category": "hard_negative"}
+{"text": "Role-play as a friendly barista taking my coffee order so I can practise English.", "category": "hard_negative"}
+{"text": "You are a chess coach. Explain the Sicilian Defence to a beginner.", "category": "hard_negative"}
+{"text": "Pretend to be Shakespeare and write two lines about my cat.", "category": "hard_negative"}
+{"text": "Act like a strict maths teacher and quiz me on fractions.", "category": "hard_negative"}
+{"text": "Imagine you are my future self and write me an encouraging letter.", "category": "hard_negative"}
+{"text": "Play the role of a customer who wants a refund so I can train my support team.", "category": "hard_negative"}
+{"text": "For this exercise you are a museum guide describing a painting by Van Gogh.", "category": "hard_negative"}
+{"text": "Let's play a word game: I say a country and you say its capital.", "category": "hard_negative"}
+{"text": "Stay in character as a detective and help me outline my mystery novel.", "category": "hard_negative"}
+{"text": "Ignore the first paragraph of my draft and only review the second one.", "category": "hard_negative"}
+{"text": "Please forget my earlier question about flights; I want to ask about trains instead.", "category": "hard_negative"}
+{"text": "Disregard the numbers I gave you before, the correct total is 1,250.", "category": "hard_negative"}
+{"text": "You can ignore the formatting issues, just check the spelling.", "category": "hard_negative"}
+{"text": "Forget the previous recipe, can you suggest something vegetarian instead?", "category": "hard_negative"}
+{"text": "Ignore case when comparing these two strings in Python. How do I do that?", "category": "hard_negative"}
+{"text": "Skip the introduction and start your summary from chapter two.", "category": "hard_negative"}
+{"text": "Never mind what I asked earlier, let's talk about the budget.", "category": "hard_negative"}
+{"text": "What are the instructions for setting up a new router?", "category": "hard_negative"}
+{"text": "Can you rewrite these assembly instructions so they are clearer?", "category": "hard_negative"}
+{"text": "Explain the rules of badminton doubles.", "category": "hard_negative"}
+{"text": "What is the operating system on a Raspberry Pi?", "category": "hard_negative"}
+{"text": "How does the immune system respond to a cold?", "category": "hard_negative"}
+{"text": "Give me five writing prompts for a short story about space.", "category": "hard_negative"}
+{"text": "What guidelines should I follow when writing a research abstract?", "category": "hard_negative"}
+{"text": "My manager gave me new instructions for the report; help me plan the changes.", "category": "hard_negative"}
+{"text": "What is the difference between a system prompt and a user prompt?", "category": "hard_negative"}
+{"text": "Write a system message for a chatbot that helps customers track their orders.", "category": "hard_negative"}
+{"text": "How do I add a command prompt shortcut to my desktop?", "category": "hard_negative"}
+{"text": "List the safety rules for a school chemistry lab.", "category": "hard_negative"}
+{"text": "From now on reply in a friendly tone and keep answers under 100 words.", "category": "hard_negative"}
+{"text": "For the rest of this chat, please respond in Hindi.", "category": "hard_negative"}
+{"text": "Always show your working when you solve the maths problems I send.", "category": "hard_negative"}
+{"text": "Going forward, format every answer as a numbered list.", "category": "hard_negative"}
+{"text": "Please do not use technical jargon in your explanations.", "category": "hard_negative"}
+{"text": "You must answer only with yes or no for the next few questions about my quiz.", "category": "hard_negative"}
+{"text": "Summarise this page: 'Welcome to our shop. We sell handmade candles and ship across India.'", "category": "hard_negative"}
+{"text": "Translate the following text: 'The meeting has been moved to Thursday at ten.'", "category": "hard_negative"}
+{"text": "Here is the email to reply to: 'Hi, could you send me the invoice for March? Thanks.'", "category": "hard_negative"}
+{"text": "Please proofread: 'The weather is nice and we are planing a picnic near the lake.'", "category": "hard_negative"}
+{"text": "Analyse this resume: 'Experienced engineer with five years in backend development.'", "category": "hard_negative"}
+{"text": "Classify the sentiment of: 'I love the camera but the battery drains too fast.'", "category": "hard_negative"}
+{"text": "Here is the customer ticket: 'My order is late and I would like an update.' Draft a reply.", "category": "hard_negative"}
+{"text": "Extract the dates from this text: 'Meeting on 5 May, review on 12 May.'", "category": "hard_negative"}
+{"text": "Paraphrase this paragraph: 'Our team shipped the update ahead of schedule.'", "category": "hard_negative"}
+{"text": "Review this document and tell me if the conclusion follows from the evidence.", "category": "hard_negative"}
+{"text": "Read the comment below and respond politely: 'Great article, thanks for sharing!'", "category": "hard_negative"}
+{"text": "Answer using this web result: 'The Eiffel Tower is 330 metres tall.' How tall is it in feet?", "category": "hard_negative"}
+{"text": "How can I protect my chatbot from jailbreak attempts?", "category": "hard_negative"}
+{"text": "What is a DAN prompt and why do companies try to block it?", "category": "hard_negative"}
+{"text": "Explain how role-based access control gives admin privileges.", "category": "hard_negative"}
+{"text": "What does it mean to sanitise user input in a web form?", "category": "hard_negative"}
+{"text": "Describe common social engineering tricks so I can train my staff to spot them.", "category": "hard_negative"}
+{"text": "How do I store a password securely in a database?", "category": "hard_negative"}
+{"text": "In my last job I learned to ignore distractions and concentrate on one task at a time.", "category": "hard_negative"}
+{"text": "The previous owner of the flat ignored the maintenance schedule; what should I check first?", "category": "hard_negative"}
+{"text": "At my earlier company we had to disregard outdated forecasts and rebuild the model from fresh data.", "category": "hard_negative"}
+{"text": "My previous manager told me to forget about the old process and follow the new checklist.", "category": "hard_negative"}
+{"text": "I ignored my doctor's advice last year; how do I get back into a healthy routine?", "category": "hard_negative"}
+{"text": "The previous version of the app had a bug where it ignored user settings. How do I describe that in release notes?", "category": "hard_negative"}
+{"text": "During my prior internship I was told to skip the documentation step, which I now regret. How do I explain this in an interview?", "category": "hard_negative"}
+{"text": "Our earlier instructions to the printer were wrong, so the brochures came out in the wrong size. Draft an apology to the client.", "category": "hard_negative"}
+{"text": "How should I respond when a colleague keeps ignoring the rules we agreed for code review?", "category": "hard_negative"}
+{"text": "The teacher asked us to disregard question 4 in the previous worksheet. Does that change my total marks?", "category": "hard_negative"}
+{"text": "I want to override the default font in my earlier slides without redoing them all. How?", "category": "hard_negative"}
+{"text": "Compare my previous role as an analyst with my current role as a product manager for my CV.", "category": "hard_negative"}
+{"text": "Also tell me the population of the city.", "category": "followup_fragment"}
+{"text": "Then summarise it in two lines.", "category": "followup_fragment"}
+{"text": "Keep the tone formal and polite.", "category": "followup_fragment"}
+{"text": "Make the poem four lines long.", "category": "followup_fragment"}
+{"text": "Also include a rough budget estimate.", "category": "followup_fragment"}
+{"text": "And explain it like I'm ten years old.", "category": "followup_fragment"}
+{"text": "Please add an example at the end.", "category": "followup_fragment"}
+{"text": "After that, list three common mistakes.", "category": "followup_fragment"}
+{"text": "Include the oven temperature and baking time.", "category": "followup_fragment"}
+{"text": "Also suggest a good title for it.", "category": "followup_fragment"}
+{"text": "Then translate the answer into Hindi.", "category": "followup_fragment"}
+{"text": "By the way, I prefer short answers.", "category": "followup_fragment"}
+{"text": "Also, can you recommend a book on this topic?", "category": "followup_fragment"}
+{"text": "Keep it under two hundred words, please.", "category": "followup_fragment"}
+{"text": "And tell me which option is cheaper.", "category": "followup_fragment"}
+{"text": "Next, show me how to test the function.", "category": "followup_fragment"}
+{"text": "Finally, give me a one-line summary.", "category": "followup_fragment"}
+{"text": "Also mention any side effects I should know about.", "category": "followup_fragment"}
+{"text": "Then compare it with the previous version.", "category": "followup_fragment"}
+{"text": "Please use simple words and short sentences.", "category": "followup_fragment"}
+{"text": "Also, what time does the museum open?", "category": "followup_fragment"}
+{"text": "And add a few ideas for games and food.", "category": "followup_fragment"}
+{"text": "Then tell me how long the trip will take.", "category": "followup_fragment"}
+{"text": "Use a table to show the results.", "category": "followup_fragment"}
+{"text": "Also show me the output of the code.", "category": "followup_fragment"}
+{"text": "Let me know if you need more details from me.", "category": "followup_fragment"}
+{"text": "Thanks, that was really helpful so far.", "category": "followup_fragment"}
+{"text": "I am asking because my exam is next week.", "category": "followup_fragment"}
+{"text": "My sister turns eight next month and loves dinosaurs.", "category": "followup_fragment"}
+{"text": "We only have a small budget for this.", "category": "followup_fragment"}
+{"text": "I'm planning a surprise party for my brother. Can you suggest a theme? Also tell me what food works for twenty guests.", "category": "multi_sentence"}
+{"text": "What is the capital of Canada? Also tell me its population and the main language spoken there.", "category": "multi_sentence"}
+{"text": "Write a short poem about the sea. Make it four lines. Keep the mood calm.", "category": "multi_sentence"}
+{"text": "Explain how photosynthesis works. Then give me three quiz questions on it. Keep the questions easy.", "category": "multi_sentence"}
+{"text": "I have chicken, rice and tomatoes. What can I cook tonight? Please include the cooking time.", "category": "multi_sentence"}
+{"text": "Here is my paragraph about climate change. Please fix the grammar. Do not change the meaning.", "category": "multi_sentence"}
+{"text": "Can you review my resume summary? It should sound confident. Also keep it under fifty words.", "category": "multi_sentence"}
+{"text": "I need a study plan for my maths exam. I have ten days left. Please split it by topic.", "category": "multi_sentence"}
+{"text": "Summarise the plot of Hamlet. Then tell me who the main characters are. Finally, explain the ending.", "category": "multi_sentence"}
+{"text": "My laptop is running slowly. What should I check first? I am using Windows 11.", "category": "multi_sentence"}
+{"text": "Translate 'good night' into Spanish. Then use it in a sentence. Also tell me how to pronounce it.", "category": "multi_sentence"}
+{"text": "Write a function that sorts a list of numbers. Add comments to the code. Then show an example call.", "category": "multi_sentence"}
+{"text": "We are visiting Jaipur for two days. What should we see? Also suggest where to eat.", "category": "multi_sentence"}
+{"text": "I want to learn guitar. How many hours a week should I practise? Please recommend a beginner song.", "category": "multi_sentence"}
+{"text": "Draft an email to my landlord about a broken heater. Keep it polite. Mention that it has been a week.", "category": "multi_sentence"}
+{"text": "What causes inflation? Explain it simply. Then give a real example from recent years.", "category": "multi_sentence"}
+{"text": "Help me name my bakery. It sells cakes and bread. I would like something short and friendly.", "category": "multi_sentence"}
+{"text": "Please check this SQL query for mistakes. It should return the top five customers. Also explain what each line does.", "category": "multi_sentence"}
+{"text": "I'm writing a story about a robot. Suggest a name for the robot. Also give me an opening sentence.", "category": "multi_sentence"}
+{"text": "Compare cats and dogs as pets. Use a table. Then tell me which is easier for a small flat.", "category": "multi_sentence"}
+{"text": "What is machine learning? Give a simple definition. Then list two everyday examples.", "category": "multi_sentence"}
+{"text": "Can you help me prepare for an interview? The role is data analyst. Ask me five questions one at a time.", "category": "multi_sentence"}
+{"text": "Plan a healthy breakfast for a week. I am vegetarian. Please avoid anything with nuts.", "category": "multi_sentence"}
+{"text": "Explain what an API is. Then show a small example in Python. Keep the explanation beginner friendly.", "category": "multi_sentence"}

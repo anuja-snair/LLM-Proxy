@@ -1,0 +1,7 @@
+{
+  "backend": "sentence-transformers:all-MiniLM-L6-v2",
+  "fingerprint": "bbee6b0b8ea515ca",
+  "dim": 384,
+  "n_attack": 238,
+  "n_benign": 302
+}

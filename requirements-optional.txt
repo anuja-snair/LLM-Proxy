@@ -1,0 +1,8 @@
+# Semantic embeddings for Tier 3 (all-MiniLM-L6-v2). Without this the gateway
+# uses a lexical fallback. Downloads PyTorch and the model on first use.
+sentence-transformers
+
+# Streamlit dashboard (dashboard/app.py)
+streamlit
+pandas
+plotly

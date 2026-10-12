@@ -1,0 +1,10 @@
+# Core gateway (everything needed for `python run_proxy.py`)
+fastapi
+uvicorn
+scikit-learn
+numpy
+requests
+pydantic>=2
+joblib
+# Only needed to run the tests in tests/test_api.py
+httpx

@@ -1,0 +1,16 @@
+{
+  "sentence-transformers:all-MiniLM-L6-v2": {
+    "floor": 0.28,
+    "full": 0.506,
+    "match": 0.787,
+    "tuned_at": "2026-10-04T19:48:50",
+    "n_prompts": 540,
+    "held_out": {
+      "attacks_blocked": 95.81,
+      "attacks_missed": 0.27,
+      "benign_blocked": 0.56,
+      "benign_allowed": 90.9,
+      "benign_sanitized": 8.54
+    }
+  }
+}
