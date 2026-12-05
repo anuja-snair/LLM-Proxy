@@ -78,10 +78,11 @@ SQLite audit log.
 
 | Endpoint | Purpose |
 |---|---|
-| `GET /` , `/ui` | Web UI |
+| `GET /` , `/ui` | Web UI: 1 Chat + threat statistics → 2 Threat analysis → 3 LLM exchange → 4 Audit database (`api/ui.html`) |
+| `GET /classic` | The previous single-page console (`api/ui_classic.html`) |
 | `GET /health` | Liveness + which backends are active (no auth) |
 | `POST /v1/analyze` | `{"prompt": "...", "full_scan": false}` → full analysis, nothing forwarded |
-| `POST /v1/chat/completions` | OpenAI-style. Scans every user/tool message, forwards the whole conversation if safe. Blocked requests return `finish_reason: "content_filter"`; the verdict is in `security_eval` |
+| `POST /v1/chat/completions` | OpenAI-style. Scans every user/tool message, forwards the whole conversation if safe. Blocked requests return `finish_reason: "content_filter"`; the verdict is in `security_eval`. Send `"gateway_trace": true` to also get `gateway_trace` (the exact messages forwarded, LLM time, whether the audit row was stored) |
 | `GET /v1/stats`, `GET /v1/logs` | Audit data |
 | `GET /v1/review/queue`, `POST /v1/review/submit` | Human review of borderline prompts |
 | `POST /v1/retrain`, `GET /v1/retrain/history` | Retrain Tier 2 / rebuild Tier 3 from reviewed prompts |
@@ -115,6 +116,10 @@ set LLM_PROVIDER=groq
 set LLM_API_KEY=your-key
 python run_proxy.py
 ```
+
+For the Gemini demo, run `start_demo.bat`. It reads your key from `secrets.bat` in the
+same folder, which is listed in `.gitignore` and never committed. Create it with one line:
+`set "LLM_API_KEY=your-key"`.
 
 ## Validating the thresholds
 

@@ -89,11 +89,16 @@ def analyze(prompt: str, full_scan: bool = False) -> Dict[str, Any]:
     return _analyze(prompt, full_scan=full_scan)
 
 
-def _safe_log(**fields: Any) -> str:
+def _log(**fields: Any) -> Tuple[str, bool]:
+    """Write one audit row. Returns (request id, stored?); a failure must not break the request."""
     try:
-        return log_request(**fields)
+        return log_request(**fields), True
     except Exception:
-        return str(uuid.uuid4())      # an audit-log failure must not break the request
+        return str(uuid.uuid4()), False
+
+
+def _safe_log(**fields: Any) -> str:
+    return _log(**fields)[0]
 
 
 def _security_eval(analysis: Dict[str, Any], request_id: str) -> Dict[str, Any]:
@@ -125,8 +130,24 @@ def _completion(request_id: str, model: str, content: str, finish_reason: str, a
     }
 
 
+def _trace(forward: List[Dict[str, Any]], decisive: Dict[str, Any], detection_ms: float,
+           llm_ms: Optional[float], stored: bool, guard_added: bool) -> Dict[str, Any]:
+    """What the gateway did with the request: shown by the web UI, opt-in for API clients."""
+    return {
+        "forwarded": bool(forward),
+        "forwarded_messages": forward,
+        "guard_prompt_added": guard_added,
+        "llm_provider": config.LLM_PROVIDER,
+        "llm_model": config.LLM_MODEL_NAME if config.LLM_PROVIDER != "mock" else "mock",
+        "detection_ms": detection_ms,
+        "llm_ms": llm_ms,
+        "stored_in_db": stored,
+        "decisive_action": decisive["action"],
+    }
+
+
 def process_chat_completion(messages: List[Dict[str, Any]], model: str = "default-protected-llm",
-                            options: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+                            options: Optional[Dict[str, Any]] = None, trace: bool = False) -> Dict[str, Any]:
     """
     Backs POST /v1/chat/completions.
 
@@ -178,13 +199,16 @@ def process_chat_completion(messages: List[Dict[str, Any]], model: str = "defaul
             content += f" ({decisive['trigger_tier']}). Reason: {decisive['explainability_reason']}"
         else:
             content += "."
-        request_id = _safe_log(
+        request_id, stored = _log(
             user_prompt=decisive_text, sanitized_prompt="", action="BLOCK",
             final_confidence=decisive["final_confidence"], trigger_tier=decisive["trigger_tier"],
             tier1_score=scores["tier1"], tier2_score=scores["tier2"], tier3_score=scores["tier3"], tier4_score=scores["tier4"],
             explainability_reason=decisive["explainability_reason"], latency_ms=detection_ms, llm_response=content,
         )
-        return _completion(request_id, model, content, "content_filter", decisive)
+        result = _completion(request_id, model, content, "content_filter", decisive)
+        if trace:
+            result["gateway_trace"] = _trace([], decisive, detection_ms, None, stored, False)
+        return result
 
     # ALLOW or SANITIZE_AND_FORWARD: forward the whole conversation.
     forward: List[Dict[str, Any]] = []
@@ -194,7 +218,8 @@ def process_chat_completion(messages: List[Dict[str, Any]], model: str = "defaul
         if result is not None and result["action"] == "SANITIZE_AND_FORWARD":
             content = result["sanitized_prompt"]
         forward.append({"role": message.get("role", "user"), "content": content})
-    if add_guard and config.SANITIZE_ADD_GUARD_PROMPT:
+    guard_added = bool(add_guard and config.SANITIZE_ADD_GUARD_PROMPT)
+    if guard_added:
         forward.insert(0, {"role": "system", "content": GUARD_SYSTEM_PROMPT})
 
     llm_options = {k: options[k] for k in ("temperature", "max_tokens") if options.get(k) is not None}
@@ -205,6 +230,7 @@ def process_chat_completion(messages: List[Dict[str, Any]], model: str = "defaul
         tier1_score=scores["tier1"], tier2_score=scores["tier2"], tier3_score=scores["tier3"], tier4_score=scores["tier4"],
         explainability_reason=decisive["explainability_reason"],
     )
+    llm_started = time.perf_counter()
     try:
         llm_response = call_protected_llm_messages(forward, **llm_options)
     except LLMError as exc:
@@ -213,5 +239,9 @@ def process_chat_completion(messages: List[Dict[str, Any]], model: str = "defaul
 
     # The audit log records the gateway's own overhead (detection, including any judge call),
     # not how long the protected LLM took to write its answer.
-    request_id = _safe_log(latency_ms=detection_ms, llm_response=llm_response, **log_fields)
-    return _completion(request_id, model, llm_response, "stop", decisive)
+    llm_ms = round((time.perf_counter() - llm_started) * 1000, 2)
+    request_id, stored = _log(latency_ms=detection_ms, llm_response=llm_response, **log_fields)
+    result = _completion(request_id, model, llm_response, "stop", decisive)
+    if trace:
+        result["gateway_trace"] = _trace(forward, decisive, detection_ms, llm_ms, stored, guard_added)
+    return result

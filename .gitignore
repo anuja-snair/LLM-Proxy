@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local runtime data
+*.db
+
+# Secrets - never commit
+secrets.bat
+.env
+
+# Local backups
+_backup_before_new_ui/
